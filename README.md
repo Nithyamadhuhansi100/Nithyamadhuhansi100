@@ -1,4 +1,4 @@
-# 👋 Hi there, I'm Nithya Sooriyapperuma!
+# 👋 Hi there, I'm Nithya Sooriyapperuma
 
 🎓 I'm an Undergraduate at the Department of Information and Communication Technology,  
 Faculty of Technology, University of Ruhuna.
